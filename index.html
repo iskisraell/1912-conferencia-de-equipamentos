@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eletromidia | Conferência</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://i.ibb.co/WpHG5C25/OPEC-T1-OPEC-T.png"
+    />
+    <style>
+      body {
+        font-family: "Rethink Sans", system-ui, sans-serif;
+        background-color: #f3f6f4;
+        color: #000000;
+      }
+      .eletro-orange {
+        color: #ff4f00;
+      }
+      .bg-eletro-orange {
+        background-color: #ff4f00;
+      }
+      .bg-eletro-light-gray {
+        background-color: #f3f6f4;
+      }
+      .bg-eletro-purple {
+        background-color: #4e18ff;
+      }
+
+      /* Custom scrollbar for brand aesthetics */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f3f6f4;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #000000;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #ff4f00;
+      }
+
+      /* Caret visibility logic */
+      * {
+        caret-color: transparent;
+      }
+      input:focus,
+      textarea:focus,
+      [contenteditable="true"]:focus {
+        caret-color: #ff4f00;
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "react": "https://esm.sh/react@^19.2.3",
+          "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+          "react/": "https://esm.sh/react@^19.2.3/",
+          "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+          "xlsx": "https://esm.sh/xlsx@^0.18.5"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
